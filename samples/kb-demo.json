@@ -1,0 +1,92 @@
+[
+  {
+    "id": 1,
+    "question": "What is your full name?",
+    "answer": "John Smith",
+    "updatedAt": "2024-12-20T00:00:00.000Z"
+  },
+  {
+    "id": 2,
+    "question": "What is your email address?",
+    "answer": "john.smith@example.com",
+    "updatedAt": "2024-12-20T00:00:00.000Z"
+  },
+  {
+    "id": 3,
+    "question": "What is your phone number?",
+    "answer": "+1-555-123-4567",
+    "updatedAt": "2024-12-20T00:00:00.000Z"
+  },
+  {
+    "id": 4,
+    "question": "What is your date of birth?",
+    "answer": "1990-05-15",
+    "updatedAt": "2024-12-20T00:00:00.000Z"
+  },
+  {
+    "id": 5,
+    "question": "What is your address?",
+    "answer": "123 Main Street, San Francisco, CA 94105",
+    "updatedAt": "2024-12-20T00:00:00.000Z"
+  },
+  {
+    "id": 6,
+    "question": "What is your pincode?",
+    "answer": "94105",
+    "updatedAt": "2024-12-20T00:00:00.000Z"
+  },
+  {
+    "id": 7,
+    "question": "What is your company name?",
+    "answer": "Tech Solutions Inc",
+    "updatedAt": "2024-12-20T00:00:00.000Z"
+  },
+  {
+    "id": 8,
+    "question": "What is your job title?",
+    "answer": "Senior Software Engineer",
+    "updatedAt": "2024-12-20T00:00:00.000Z"
+  },
+  {
+    "id": 9,
+    "question": "What is your PAN number?",
+    "answer": "ABCDE1234F",
+    "updatedAt": "2024-12-20T00:00:00.000Z"
+  },
+  {
+    "id": 10,
+    "question": "What is your Aadhaar number?",
+    "answer": "1234-5678-9012",
+    "updatedAt": "2024-12-20T00:00:00.000Z"
+  },
+  {
+    "id": 11,
+    "question": "What is your passport number?",
+    "answer": "A12345678",
+    "updatedAt": "2024-12-20T00:00:00.000Z"
+  },
+  {
+    "id": 12,
+    "question": "What is your emergency contact?",
+    "answer": "Jane Smith - 555-987-6543",
+    "updatedAt": "2024-12-20T00:00:00.000Z"
+  },
+  {
+    "id": 13,
+    "question": "What is your LinkedIn profile?",
+    "answer": "https://linkedin.com/in/johnsmith",
+    "updatedAt": "2024-12-20T00:00:00.000Z"
+  },
+  {
+    "id": 14,
+    "question": "What is your highest qualification?",
+    "answer": "Master of Science in Computer Science",
+    "updatedAt": "2024-12-20T00:00:00.000Z"
+  },
+  {
+    "id": 15,
+    "question": "What is your preferred work location?",
+    "answer": "Remote / San Francisco Bay Area",
+    "updatedAt": "2024-12-20T00:00:00.000Z"
+  }
+]

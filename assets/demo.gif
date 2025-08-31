@@ -1,0 +1,11 @@
+# Demo GIF Placeholder
+
+A demo GIF showing the extension in action would go here.
+
+Steps shown in demo:
+1. Load extension in Chrome
+2. Import sample KB from `/samples/kb-demo.json`
+3. Open test form
+4. Click extension icon → fields autofill
+5. Edit blank field → submit → save prompt
+6. Click extension again → new field fills

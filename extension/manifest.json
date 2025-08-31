@@ -1,0 +1,35 @@
+{
+  "manifest_version": 3,
+  "name": "Autofill AI Extension",
+  "version": "1.0.0",
+  "description": "Intelligent form autofill using AI-powered backend",
+  "permissions": ["storage", "activeTab", "notifications", "contextMenus"],
+  "host_permissions": ["http://127.0.0.1:8000/*", "http://localhost:8000/*"],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["content.js"],
+      "run_at": "document_end",
+      "all_frames": true,
+      "match_about_blank": true
+    }
+  ],
+  "action": {
+    "default_title": "Autofill AI - Click to autofill forms"
+  },
+  "commands": {
+    "_execute_action": {
+      "suggested_key": {
+        "default": "Ctrl+Shift+F"
+      },
+      "description": "Trigger autofill"
+    }
+  },
+  "options_page": "options.html",
+  "icons": {
+    "128": "icon.svg"
+  }
+}
